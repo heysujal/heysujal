@@ -122,7 +122,7 @@ Clinic management and an online store for an audiology clinic.
 ### What I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,nestjs,astro,tailwind,rust,wasm,postgres,mongodb,prisma,redis,docker,cloudflare,vercel,aws&perline=9" alt="TypeScript, React, Next.js, Node.js, Express, NestJS, Astro, Tailwind, Rust, WebAssembly, PostgreSQL, MongoDB, Prisma, Redis, Docker, Cloudflare, Vercel, AWS">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,astro,tailwind,rust,wasm,postgres,mongodb,prisma,redis,docker,cloudflare,vercel,aws&perline=9" alt="TypeScript, React, Next.js, Node.js, Express, Astro, Tailwind, Rust, WebAssembly, PostgreSQL, MongoDB, Prisma, Redis, Docker, Cloudflare, Vercel, AWS">
 </p>
 
 **AI:** RAG, Qdrant, Gemini, Groq, speech-to-text, LLM evals, MCP, LangChain
