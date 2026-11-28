@@ -1,64 +1,77 @@
-### Hi, I'm Sujal
+<h1 align="center">Hi, I'm Sujal</h1>
 
-I'm a full-stack engineer in Delhi. I build products end to end with React, Next.js, Node.js and TypeScript, and I add LLMs where they do real work: speech-to-text, structured extraction, RAG, agents and MCP servers.
+<p align="center">
+  <a href="https://heysujal.dev"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=560&lines=Full-stack+engineer+based+in+Delhi;I+ship+products+end+to+end;Rust+%2B+WebAssembly+in+the+browser;LLMs+that+do+real+work" alt="Full-stack engineer based in Delhi"></a>
+</p>
 
-I'm an Associate at **PwC**, working on MERN and AI features for an internal platform. Before that I spent three years at **Accenture**. There I rebuilt the mortgage, borrowing and overpayment calculators of a large UK bank, used by 1.3M+ active customers, and led the work that connected Accenture's in-house AI agent to internal apps.
+<p align="center">
+  <a href="https://heysujal.dev"><img src="https://img.shields.io/badge/heysujal.dev-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/heysujal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:sujalgupta6100@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-[heysujal.dev](https://heysujal.dev) · [LinkedIn](https://www.linkedin.com/in/heysujal) · [sujalgupta6100@gmail.com](mailto:sujalgupta6100@gmail.com)
+I'm a full-stack engineer based in Delhi. I build products end to end with React, Next.js, Node.js and TypeScript, and I bring in LLMs where they actually help: speech-to-text, structured extraction, RAG, agents and MCP servers.
+
+**Associate at PwC** · previously **Software Engineer at Accenture**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Delhi_Plywood-100%C3%97_Google_reach_in_2_months-2EA44F?style=for-the-badge&labelColor=1F2328" alt="Delhi Plywood: 100x Google reach in 2 months">
+  <img src="https://img.shields.io/badge/MegaCSV-192M_rows_in_a_browser_tab-7C3AED?style=for-the-badge&labelColor=1F2328" alt="MegaCSV: 192M rows in a browser tab">
+  <br>
+  <img src="https://img.shields.io/badge/GitLab_Hackathon-2nd_place_%C2%B7_17_MRs_merged-FC6D26?style=for-the-badge&labelColor=1F2328" alt="GitLab Hackathon: 2nd place, 17 MRs merged">
+  <img src="https://img.shields.io/badge/IncreasePDF-350%2B_files_%C2%B7_36_countries-0A66C2?style=for-the-badge&labelColor=1F2328" alt="IncreasePDF: 350+ files, 36 countries">
+</p>
 
 ---
 
 ### Things I've built
 
 **[MegaCSV](https://megacsv.com)** · [source](https://github.com/heysujal/megacsv-oss)<br>
-Opens CSV files too big for Excel in the browser. Nothing is uploaded.
-- Excel stops at 1,048,576 rows. MegaCSV has opened a 20 GB file with 192 million rows on an 8 GB MacBook Air, using a few hundred MB of memory.
-- The parser is written in Rust and compiled to WebAssembly. It reads about 1 GB/s and shows the first rows in 0.1 s.
-- You can find, filter, sort and group across the whole file, then export only the rows you need back to Excel.
+Opens CSV files too big for Excel, right in the browser. Nothing is uploaded.
+> **A 20 GB file with 192 million rows, opened on an 8 GB laptop.** Excel stops at 1 million. The parser is Rust compiled to WebAssembly and reads about 1 GB/s.
 
 `Rust` `WebAssembly` `TypeScript` `Cloudflare Workers`
 
-**Bol Kar Parchi: voice notes in, bills out, on WhatsApp** · private<br>
-My father runs a plywood shop. He sends a Hindi voice note like *"8x4 18mm ki 10 ply, 17250 … kiraya 250 … total 25,600"* and gets a typed bill image back on WhatsApp.
-- I compared Groq Whisper and Sarvam (built for Indian speech) on his real voice notes, and both now sit behind one switch.
-- The extraction prompt reads Hindi fractions (*sava*, *sade*, *paune*) and checks the line items against the total he says out loud. If one misheard number explains the gap, it fixes that number and says why.
-- 24 eval cases built from real transcripts run before every deploy. If one fails, the deploy stops.
-- Edits work the same way as orders: *"plywood 7950 ka tha"* or *"fevicol hata do"*.
+**[Delhi Plywood House](https://delhiplywood.com)**<br>
+The website for my father's plywood shop, with material calculators and call and WhatsApp tracking.
+> **Google impressions grew 100× in two months**, from about 260 a month to 27,500 in November 2026, and clicks grew 70×. Pages rank at an average position of 7, and **39 customers have tapped to call or WhatsApp the shop** straight from the site.
 
-`TypeScript` `Express` `Groq` `Sarvam AI` `WhatsApp Cloud API` `Satori` `libSQL` `Railway`
+`Next.js` `TypeScript` `Tailwind CSS` `SEO`
 
-**[ms-clarity-backfill](https://github.com/heysujal/ms-clarity-backfill)**<br>
-Microsoft Clarity's export API only returns the last 1 to 3 days, with 10 requests a day. This tool gets your full history.
-- A Chrome extension saves the data the Clarity dashboard already loads, for any date range, without sending extra requests.
-- An MCP server lets Claude, or any MCP client, answer questions about that data.
+**[IncreasePDF](https://increasepdf.com)**<br>
+Resizes a PDF or photo to the exact KB an exam or job form asks for. Files never leave the device.
+> **350+ files resized and downloaded by people in 36 countries**, with no upload and no signup.
 
-`Chrome Extension (MV3)` `MCP` `TypeScript`
+`Astro` `React` `TypeScript` `pdf-lib` `Cloudflare Workers`
 
-**[PDFAsk](https://pdfask.vercel.app)** · [source](https://github.com/heysujal/pdf-rag-app)<br>
-You upload a PDF and ask questions about it. Uploads go into a BullMQ queue. A worker splits each PDF into chunks, embeds them with Gemini and stores them in Qdrant, and answers come from the chunks that match the question. The server, worker, Redis and Qdrant each run in a Docker container.
+**Bol Kar Parchi** · private<br>
+My father sends a Hindi voice note on WhatsApp and gets a typed bill back.
+> It understands Hindi fractions like *sava*, *sade* and *paune*. If the items don't add up to the total he says out loud, it finds the misheard number and fixes it. **24 eval cases built from real voice notes must pass before every deploy.**
 
-`Node.js` `BullMQ` `Redis` `Qdrant` `Gemini` `LangChain` `Docker`
+`TypeScript` `Groq Whisper` `Sarvam AI` `WhatsApp Cloud API` `Railway`
 
 **[DrSpectra](https://drspectra.com)** · private<br>
-Clinic management and an online store for an audiology clinic, built from scratch and running in production with 480+ diagnostic test records. It has appointment booking, Razorpay payments, order tracking, an admin panel with 10+ modules, and a tinnitus self-test that generates its PDF report in the browser.
+Clinic management and an online store for an audiology clinic.
+> **Live in production with 480+ diagnostic records.** It has bookings, Razorpay payments, a 10-module admin panel and a tinnitus self-test that builds its PDF report in the browser.
 
-`React` `Node.js` `Express` `MongoDB` `TypeScript` `Razorpay`
+`React` `Node.js` `MongoDB` `Razorpay`
 
-<details>
-<summary><b>More things I've built</b></summary>
-<br>
+#### Browser extensions
 
 | | |
 |---|---|
-| [IncreasePDF](https://increasepdf.com) | Resizes a PDF or photo to the exact KB an exam or job form asks for. Files never leave the device. |
-| [Delhi Plywood House](https://delhiplywood.com) | Website for my father's shop, with material calculators and tracking for calls and WhatsApp enquiries. |
-| [Stormdraw](https://stormdraw.vercel.app) | A multiplayer whiteboard built with WebSockets, JWT-protected rooms, Prisma and Turborepo. |
-| Pulse Check | Estimates heart rate and breathing rate from a 30-second phone-camera scan using rPPG signal processing, with 44 unit tests. |
-| One-Hit Samurai | An online duel game for up to 8 players, connected peer to peer over WebRTC. The host's browser runs the match. |
-| [Copy as Markdown](https://github.com/heysujal/reddit-yt-in-markdown-chrome-extension) | A Chrome extension that turns a Reddit thread or YouTube video, with every comment, into Markdown you can paste into an LLM. |
-| [Eisenhower Matrix](https://eisenhowermatrixtodo.com) | A to-do app with no signup, available in 10 languages. |
+| **[ms-clarity-backfill](https://github.com/heysujal/ms-clarity-backfill)** | Microsoft Clarity's API only returns the last 3 days. This gets your **full history**, and its MCP server lets Claude answer questions about it. |
+| **[Copy as Markdown](https://github.com/heysujal/reddit-yt-in-markdown-chrome-extension)** | Turns a Reddit thread or YouTube video, **with every comment**, into Markdown you can paste into an LLM. |
 
-</details>
+#### More
+
+| | |
+|---|---|
+| **[PDFAsk](https://pdfask.vercel.app)** | Ask questions about any PDF. A queue-based RAG pipeline with BullMQ workers, Gemini embeddings and Qdrant. |
+| **[Eisenhower Matrix](https://eisenhowermatrixtodo.com)** | A to-do app that sorts tasks by urgent and important. No signup, in 10 languages, **used in 10 countries**. |
+| **[Stormdraw](https://stormdraw.vercel.app)** | A multiplayer whiteboard with WebSockets and private rooms. |
+| **Pulse Check** | Reads heart rate and breathing rate from a 30-second phone-camera scan. |
+| **One-Hit Samurai** | An online duel game for up to 8 players, peer to peer over WebRTC. |
 
 ---
 
@@ -99,7 +112,7 @@ Clinic management and an online store for an audiology clinic, built from scratc
 
   </details>
 
-- **Docusaurus:** made code block language names case-insensitive. This shipped in v3.0.0. [#9183](https://github.com/facebook/docusaurus/pull/9183)
+- **Docusaurus:** made code block language names case-insensitive. Shipped in v3.0.0. [#9183](https://github.com/facebook/docusaurus/pull/9183)
 - **Excalidraw:** stopped the search menu from opening over an open dialog. [#9279](https://github.com/excalidraw/excalidraw/pull/9279)
 - **Signal Desktop:** fixed link previews so HTML entities are unescaped. [#5412](https://github.com/signalapp/Signal-Desktop/pull/5412)
 - More merged work in sigstore/fulcio, python/typeshed, litmuschaos, freeCodeCamp and json-schema-org. [See all merged PRs](https://github.com/search?q=author%3Aheysujal+is%3Apr+is%3Amerged&type=pullrequests).
@@ -108,9 +121,10 @@ Clinic management and an online store for an audiology clinic, built from scratc
 
 ### What I work with
 
-**Frontend:** React, Next.js, TypeScript, Tailwind CSS, Astro, Zustand, React Query, Jest<br>
-**Backend:** Node.js, Express, NestJS, PostgreSQL, MongoDB, Prisma, Redis, BullMQ, WebSockets<br>
-**AI:** RAG, vector databases (Qdrant), Gemini, Groq, speech-to-text, LLM evals, MCP, LangChain<br>
-**Infra:** Docker, Cloudflare Workers and D1, Vercel, Railway, AWS EC2, CI/CD
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,nestjs,astro,tailwind,rust,wasm,postgres,mongodb,prisma,redis,docker,cloudflare,vercel,aws&perline=9" alt="TypeScript, React, Next.js, Node.js, Express, NestJS, Astro, Tailwind, Rust, WebAssembly, PostgreSQL, MongoDB, Prisma, Redis, Docker, Cloudflare, Vercel, AWS">
+</p>
+
+**AI:** RAG, Qdrant, Gemini, Groq, speech-to-text, LLM evals, MCP, LangChain
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=heysujal&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge" alt="Profile views"></p>
