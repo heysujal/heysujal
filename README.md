@@ -57,8 +57,6 @@ Clinic management and an online store for an audiology clinic.<br>
 ### Open source
 
 - **GitLab Hackathon, October 2024: 2nd place.** I got 17 merge requests merged across GitLab, the GitLab Web IDE, the Gemnasium analyzer and GitLab's contributor tools. [Hackathon profile](https://contributors.gitlab.com/users/heysujal?fromDate=2024-10-14&toDate=2025-04-11).
-  <details>
-  <summary>All 17 merge requests</summary>
 
   **gitlab-org/gitlab**
   - [!171313](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/171313) Hide "Explain this code" when non-code content is selected in markdown preview
@@ -88,8 +86,6 @@ Clinic management and an online store for an audiology clinic.<br>
 
   **gitlab-community/meta**
   - [!78](https://gitlab.com/gitlab-community/meta/-/merge_requests/78) Fix user profile link in the comment template
-
-  </details>
 
 - **Docusaurus:** made code block language names case-insensitive. Shipped in v3.0.0. [#9183](https://github.com/facebook/docusaurus/pull/9183)
 - **Excalidraw:** stopped the search menu from opening over an open dialog. [#9279](https://github.com/excalidraw/excalidraw/pull/9279)
