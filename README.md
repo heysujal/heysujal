@@ -49,8 +49,6 @@ Clinic management and an online store for an audiology clinic.<br>
 | **[PDFAsk](https://pdfask.vercel.app)** | Ask questions about any PDF. A queue-based RAG pipeline with BullMQ workers, Gemini embeddings and Qdrant. |
 | **[Eisenhower Matrix](https://eisenhowermatrixtodo.com)** | A to-do app that sorts tasks by urgent and important. No signup, in 10 languages, **used in 10 countries**. |
 | **[Stormdraw](https://stormdraw.vercel.app)** | A multiplayer whiteboard with WebSockets and private rooms. |
-| **Pulse Check** | Reads heart rate and breathing rate from a 30-second phone-camera scan. |
-| **One-Hit Samurai** | An online duel game for up to 8 players, peer to peer over WebRTC. |
 
 ---
 
@@ -87,47 +85,10 @@ Clinic management and an online store for an audiology clinic.<br>
   **gitlab-community/meta**
   - [!78](https://gitlab.com/gitlab-community/meta/-/merge_requests/78) Fix user profile link in the comment template
 
-- **Other merged pull requests**
-
-  **facebook/docusaurus**
-  - [#9183](https://github.com/facebook/docusaurus/pull/9183) Make code block language names case-insensitive. Shipped in v3.0.0.
-  - [#9065](https://github.com/facebook/docusaurus/pull/9065) Update the link for commonly used languages
-
-  **excalidraw/excalidraw**
-  - [#9279](https://github.com/excalidraw/excalidraw/pull/9279) Stop the search menu from opening over an open dialog
-
-  **signalapp/Signal-Desktop**
-  - [#5412](https://github.com/signalapp/Signal-Desktop/pull/5412) Unescape HTML entities in link previews
-
-  **python/typeshed**
-  - [#10327](https://github.com/python/typeshed/pull/10327) Add `_file` to `SpooledTemporaryFile` in `tempfile.pyi`
-
-  **sigstore/fulcio**
-  - [#1980](https://github.com/sigstore/fulcio/pull/1980) Mark the principal and issuer classes in `pkg/identity` as deprecated
-
-  **litmuschaos/litmus-go**
-  - [#732](https://github.com/litmuschaos/litmus-go/pull/732) Add `openssh-clients` to the Dockerfile
-  - [#730](https://github.com/litmuschaos/litmus-go/pull/730) Use `revertErr` instead of `err`
-
-  **freeCodeCamp/freeCodeCamp**
-  - [#42515](https://github.com/freeCodeCamp/freeCodeCamp/pull/42515) Rename "APIs and Microservices" to include "Backend"
-  - [#42140](https://github.com/freeCodeCamp/freeCodeCamp/pull/42140) Fix a typo in the APIs and Microservices projects intro
-
-  **json-schema-org**
-  - [tour#94](https://github.com/json-schema-org/tour/pull/94) Add a link checker report GitHub Action
-  - [website#1222](https://github.com/json-schema-org/website/pull/1222) Add swift-json-schema to the tooling data
-  - [website#1176](https://github.com/json-schema-org/website/pull/1176) Add the Cookpad case study
-  - [website#987](https://github.com/json-schema-org/website/pull/987) Add justinrainbow/json-schema to the tooling page
-
-  **TheAlgorithms/C-Plus-Plus**
-  - [#1558](https://github.com/TheAlgorithms/C-Plus-Plus/pull/1558) Add DNF sort
-  - [#2486](https://github.com/TheAlgorithms/C-Plus-Plus/pull/2486) Update the CMake version
-
-  **azouaoui-med/react-pro-sidebar**
-  - [#143](https://github.com/azouaoui-med/react-pro-sidebar/pull/143) Remove an extra closing parenthesis
-
-  **EddieHubCommunity/good-first-issue-finder**
-  - [#358](https://github.com/EddieHubCommunity/good-first-issue-finder/pull/358) Trim the search string before searching
+- **Docusaurus:** made code block language names case-insensitive. Shipped in v3.0.0. [#9183](https://github.com/facebook/docusaurus/pull/9183)
+- **Excalidraw:** stopped the search menu from opening over an open dialog. [#9279](https://github.com/excalidraw/excalidraw/pull/9279)
+- **Signal Desktop:** fixed link previews so HTML entities are unescaped. [#5412](https://github.com/signalapp/Signal-Desktop/pull/5412)
+- More merged work in sigstore/fulcio, python/typeshed, litmuschaos, freeCodeCamp and json-schema-org. [See all merged PRs](https://github.com/search?q=author%3Aheysujal+is%3Apr+is%3Amerged&type=pullrequests).
 
 ---
 
