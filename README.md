@@ -1,60 +1,39 @@
-<h1 align="center">Hi, I'm Sujal</h1>
-
-<p align="center">
-  <a href="https://heysujal.dev"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=560&lines=Full-stack+engineer+based+in+Delhi;I+ship+products+end+to+end;Rust+%2B+WebAssembly+in+the+browser;LLMs+that+do+real+work" alt="Full-stack engineer based in Delhi"></a>
-</p>
-
-<p align="center">
-  <a href="https://heysujal.dev"><img src="https://img.shields.io/badge/heysujal.dev-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/heysujal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:sujalgupta6100@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+### Hi, I'm Sujal
 
 I'm a full-stack engineer based in Delhi. I build products end to end with React, Next.js, Node.js and TypeScript, and I bring in LLMs where they actually help: speech-to-text, structured extraction, RAG, agents and MCP servers.
 
-**Associate at PwC** · previously **Software Engineer at Accenture**
+Associate at **PwC**, previously Software Engineer at **Accenture**.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Delhi_Plywood-100%C3%97_Google_reach_in_2_months-2EA44F?style=for-the-badge&labelColor=1F2328" alt="Delhi Plywood: 100x Google reach in 2 months">
-  <img src="https://img.shields.io/badge/MegaCSV-192M_rows_in_a_browser_tab-7C3AED?style=for-the-badge&labelColor=1F2328" alt="MegaCSV: 192M rows in a browser tab">
-  <br>
-  <img src="https://img.shields.io/badge/GitLab_Hackathon-2nd_place_%C2%B7_17_MRs_merged-FC6D26?style=for-the-badge&labelColor=1F2328" alt="GitLab Hackathon: 2nd place, 17 MRs merged">
-  <img src="https://img.shields.io/badge/IncreasePDF-350%2B_files_%C2%B7_36_countries-0A66C2?style=for-the-badge&labelColor=1F2328" alt="IncreasePDF: 350+ files, 36 countries">
-</p>
+[heysujal.dev](https://heysujal.dev) · [LinkedIn](https://www.linkedin.com/in/heysujal) · [sujalgupta6100@gmail.com](mailto:sujalgupta6100@gmail.com)
 
 ---
 
 ### Things I've built
 
 **[MegaCSV](https://megacsv.com)** · [source](https://github.com/heysujal/megacsv-oss)<br>
-Opens CSV files too big for Excel, right in the browser. Nothing is uploaded.
-> **A 20 GB file with 192 million rows, opened on an 8 GB laptop.** Excel stops at 1 million. The parser is Rust compiled to WebAssembly and reads about 1 GB/s.
-
-`Rust` `WebAssembly` `TypeScript` `Cloudflare Workers`
+Opens CSV files too big for Excel, right in the browser. Nothing is uploaded.<br>
+**A 20 GB file with 192 million rows, opened on an 8 GB laptop.** Excel stops at 1 million. The parser is Rust compiled to WebAssembly and reads about 1 GB/s.<br>
+<sub>Rust · WebAssembly · TypeScript · Cloudflare Workers</sub>
 
 **[Delhi Plywood House](https://delhiplywood.com)**<br>
-The website for my father's plywood shop, with material calculators and call and WhatsApp tracking.
-> **Google impressions grew 100× in two months**, from about 260 a month to 27,500 in November 2026, and clicks grew 70×. Pages rank at an average position of 7, and **39 customers have tapped to call or WhatsApp the shop** straight from the site.
-
-`Next.js` `TypeScript` `Tailwind CSS` `SEO`
+The website for my father's plywood shop, with material calculators and call and WhatsApp tracking.<br>
+**Google impressions grew 100× in two months**, from about 260 a month to 27,500 in November 2026, and clicks grew 70×. Pages rank at an average position of 7, and **39 customers have tapped to call or WhatsApp the shop** straight from the site.<br>
+<sub>Next.js · TypeScript · Tailwind CSS · SEO</sub>
 
 **[IncreasePDF](https://increasepdf.com)**<br>
-Resizes a PDF or photo to the exact KB an exam or job form asks for. Files never leave the device.
-> **350+ files resized and downloaded by people in 36 countries**, with no upload and no signup.
-
-`Astro` `React` `TypeScript` `pdf-lib` `Cloudflare Workers`
+Resizes a PDF or photo to the exact KB an exam or job form asks for. Files never leave the device.<br>
+**350+ files resized and downloaded by people in 36 countries**, with no upload and no signup.<br>
+<sub>Astro · React · TypeScript · pdf-lib · Cloudflare Workers</sub>
 
 **Bol Kar Parchi** · private<br>
-My father sends a Hindi voice note on WhatsApp and gets a typed bill back.
-> It understands Hindi fractions like *sava*, *sade* and *paune*. If the items don't add up to the total he says out loud, it finds the misheard number and fixes it. **24 eval cases built from real voice notes must pass before every deploy.**
-
-`TypeScript` `Groq Whisper` `Sarvam AI` `WhatsApp Cloud API` `Railway`
+My father sends a Hindi voice note on WhatsApp and gets a typed bill back.<br>
+It understands Hindi fractions like *sava*, *sade* and *paune*. If the items don't add up to the total he says out loud, it finds the misheard number and fixes it. **24 eval cases built from real voice notes must pass before every deploy.**<br>
+<sub>TypeScript · Groq Whisper · Sarvam AI · WhatsApp Cloud API · Railway</sub>
 
 **[DrSpectra](https://drspectra.com)** · private<br>
-Clinic management and an online store for an audiology clinic.
-> **Live in production with 480+ diagnostic records.** It has bookings, Razorpay payments, a 10-module admin panel and a tinnitus self-test that builds its PDF report in the browser.
-
-`React` `Node.js` `MongoDB` `Razorpay`
+Clinic management and an online store for an audiology clinic.<br>
+**Live in production with 480+ diagnostic records.** It has bookings, Razorpay payments, a 10-module admin panel and a tinnitus self-test that builds its PDF report in the browser.<br>
+<sub>React · Node.js · MongoDB · Razorpay</sub>
 
 #### Browser extensions
 
@@ -121,10 +100,9 @@ Clinic management and an online store for an audiology clinic.
 
 ### What I work with
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,astro,tailwind,rust,wasm,postgres,mongodb,prisma,redis,docker,cloudflare,vercel,aws&perline=9" alt="TypeScript, React, Next.js, Node.js, Express, Astro, Tailwind, Rust, WebAssembly, PostgreSQL, MongoDB, Prisma, Redis, Docker, Cloudflare, Vercel, AWS">
-</p>
+**Frontend:** React, Next.js, TypeScript, Astro, Tailwind CSS<br>
+**Backend:** Node.js, Express, PostgreSQL, MongoDB, Prisma, Redis, BullMQ, WebSockets<br>
+**AI:** RAG, Qdrant, Gemini, Groq, speech-to-text, LLM evals, MCP, LangChain<br>
+**Systems and infra:** Rust, WebAssembly, Docker, Cloudflare Workers, Vercel, Railway, AWS
 
-**AI:** RAG, Qdrant, Gemini, Groq, speech-to-text, LLM evals, MCP, LangChain
-
-<p align="center"><img src="https://komarev.com/ghpvc/?username=heysujal&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge" alt="Profile views"></p>
+<p align="right"><img src="https://komarev.com/ghpvc/?username=heysujal&label=profile%20views&color=7c3aed&style=flat" alt="Profile views"></p>
